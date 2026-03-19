@@ -1,0 +1,18 @@
+{
+    "name": "josh/sia-lab7",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/",
+            "Josh\\SiaLab7\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "joshmanalang123s-boop",
+            "email": "joshmanalang123s@gmail.com"
+        }
+    ],
+    "require": {
+        "bramus/router": "^1.6"
+    }
+}
